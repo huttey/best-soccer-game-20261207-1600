@@ -1,0 +1,19 @@
+/* Lagoon League page shell: one canvas, centred, deep-sea backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: #06222e;
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  overflow: hidden;
+}
+#stage { width: min(100vw, calc(100vh * 16 / 9)); }
+#pitch {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+}
